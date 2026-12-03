@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sheikh Imran | Full-Stack Developer &amp; Data Analyst</title>
+  <meta name="description" content="Portfolio of Sheikh Imran — B.Tech. CSE student, Full-Stack Developer (React, Node.js, ASP.NET, Supabase) and Data Analytics Intern (Power BI, SQL)." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Sticky Navbar -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#hero" class="brand-badge">IMRAN.DEV</a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#achievements">Achievements</a>
+        <a href="#contact" class="btn btn-yellow btn-sm">Let's Talk</a>
+      </nav>
+
+      <button class="hamburger" id="hamburgerBtn" aria-label="Toggle Menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div class="mobile-menu" id="mobileMenu" hidden>
+      <a href="#skills" class="mobile-link">Skills</a>
+      <a href="#experience" class="mobile-link">Experience</a>
+      <a href="#projects" class="mobile-link">Projects</a>
+      <a href="#achievements" class="mobile-link">Achievements</a>
+      <a href="#contact" class="btn btn-yellow mobile-link">Let's Talk</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="hero" class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="tag-pill bg-lime">B.TECH. CSE &bull; ARKA JAIN UNIVERSITY</div>
+          <h1 class="hero-title">
+            HI, I'M <span class="highlight-yellow">SHEIKH IMRAN</span>.
+          </h1>
+          <p class="hero-subtitle">
+            Full-Stack Developer &amp; Data Analytics Enthusiast building scalable web apps with
+            <strong>React, Node.js, ASP.NET &amp; Supabase</strong>, and turning raw data into
+            interactive <strong>Power BI</strong> insights.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-yellow">View Projects &rarr;</a>
+            <button type="button" class="btn btn-white" id="heroCopyEmail" data-copy="imran46726.jsr@gmail.com">
+              Copy Email
+            </button>
+            <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="btn btn-blue">GitHub</a>
+            <a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer" class="btn btn-coral">LinkedIn</a>
+          </div>
+        </div>
+
+        <aside class="hero-card brutal-card bg-white">
+          <div class="card-header-bar bg-yellow">
+            <span class="mono-label">STATUS // OPEN TO WORK</span>
+            <span class="dot-group" aria-hidden="true">
+              <span class="dot"></span>
+              <span class="dot"></span>
+              <span class="dot"></span>
+            </span>
+          </div>
+          <div class="hero-card-body">
+            <div class="stat-grid">
+              <div class="stat-box bg-lime">
+                <span class="stat-num">2</span>
+                <span class="stat-label">Internships</span>
+              </div>
+              <div class="stat-box bg-blue">
+                <span class="stat-num">90%</span>
+                <span class="stat-label">Error Reduction</span>
+              </div>
+              <div class="stat-box bg-coral">
+                <span class="stat-num">60%</span>
+                <span class="stat-label">Faster AI Gen</span>
+              </div>
+              <div class="stat-box bg-yellow">
+                <span class="stat-num">500+</span>
+                <span class="stat-label">Simulated Users</span>
+              </div>
+            </div>
+            <p class="mono-note">
+              &gt; Based in Jamshedpur, India<br />
+              &gt; imran46726.jsr@gmail.com<br />
+              &gt; +91-8340445794
+            </p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Marquee Ticker -->
+    <div class="marquee-wrap" aria-hidden="true">
+      <div class="marquee-track">
+        <span>REACT.JS</span><span>&bull;</span>
+        <span>NODE.JS</span><span>&bull;</span>
+        <span>ASP.NET</span><span>&bull;</span>
+        <span>C#</span><span>&bull;</span>
+        <span>SUPABASE</span><span>&bull;</span>
+        <span>POWER BI</span><span>&bull;</span>
+        <span>SQL SERVER</span><span>&bull;</span>
+        <span>PYTHON</span><span>&bull;</span>
+        <span>MONGODB</span><span>&bull;</span>
+        <span>TYPESCRIPT</span><span>&bull;</span>
+        <span>REACT.JS</span><span>&bull;</span>
+        <span>NODE.JS</span><span>&bull;</span>
+        <span>ASP.NET</span><span>&bull;</span>
+        <span>C#</span><span>&bull;</span>
+        <span>SUPABASE</span><span>&bull;</span>
+        <span>POWER BI</span><span>&bull;</span>
+        <span>SQL SERVER</span><span>&bull;</span>
+        <span>PYTHON</span><span>&bull;</span>
+        <span>MONGODB</span><span>&bull;</span>
+        <span>TYPESCRIPT</span><span>&bull;</span>
+      </div>
+    </div>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag bg-yellow">01 // TECH STACK</span>
+          <h2 class="section-title">SKILLS &amp; TOOLS</h2>
+        </div>
+
+        <div class="skills-grid">
+          <article class="brutal-card bg-white">
+            <div class="card-header-bar bg-yellow">
+              <h3 class="card-title">Frontend</h3>
+            </div>
+            <div class="tag-cloud">
+              <span class="tech-tag">React.js</span>
+              <span class="tech-tag">ASP.NET (HTML, CSS, JS)</span>
+              <span class="tech-tag">TypeScript</span>
+              <span class="tech-tag">Tailwind CSS</span>
+              <span class="tech-tag">JavaScript</span>
+            </div>
+          </article>
+
+          <article class="brutal-card bg-white">
+            <div class="card-header-bar bg-lime">
+              <h3 class="card-title">Backend</h3>
+            </div>
+            <div class="tag-cloud">
+              <span class="tech-tag">Node.js (Express)</span>
+              <span class="tech-tag">C#</span>
+              <span class="tech-tag">JWT Authentication</span>
+              <span class="tech-tag">Google OAuth</span>
+              <span class="tech-tag">LLM APIs</span>
+            </div>
+          </article>
+
+          <article class="brutal-card bg-white">
+            <div class="card-header-bar bg-blue">
+              <h3 class="card-title">Databases</h3>
+            </div>
+            <div class="tag-cloud">
+              <span class="tech-tag">Supabase (PostgreSQL)</span>
+              <span class="tech-tag">MongoDB</span>
+              <span class="tech-tag">MySQL</span>
+              <span class="tech-tag">SQL Server</span>
+              <span class="tech-tag">Schema Design &amp; Indexing</span>
+            </div>
+          </article>
+
+          <article class="brutal-card bg-white">
+            <div class="card-header-bar bg-coral">
+              <h3 class="card-title">Tools &amp; Languages</h3>
+            </div>
+            <div class="tag-cloud">
+              <span class="tech-tag">Power BI</span>
+              <span class="tech-tag">MS Excel</span>
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">Java</span>
+              <span class="tech-tag">C</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Work Experience Section -->
+    <section id="experience" class="section bg-alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag bg-lime">02 // WORK EXPERIENCE</span>
+          <h2 class="section-title">INTERNSHIPS</h2>
+        </div>
+
+        <div class="exp-list">
+          <article class="brutal-card bg-white exp-card">
+            <div class="exp-top">
+              <div>
+                <h3 class="exp-role">Data Analytics Intern</h3>
+                <p class="exp-company">PaulTech Software Services (OPC) Pvt Ltd</p>
+              </div>
+              <span class="date-badge bg-yellow">May '25 &ndash; Jul '25</span>
+            </div>
+            <ul class="brutal-list">
+              <li>Learned and applied <strong>Power BI, SQL Server, Python, and MS Excel</strong> on real datasets.</li>
+              <li>Developed an interactive <strong>Superstore Sales Dashboard</strong> using Power BI.</li>
+              <li>Performed data cleaning and transformation using <strong>Power Query</strong> and MS Excel.</li>
+              <li>Created business KPIs including total sales, profit, and regional performance metrics.</li>
+            </ul>
+          </article>
+
+          <article class="brutal-card bg-white exp-card">
+            <div class="exp-top">
+              <div>
+                <h3 class="exp-role">Web Development Intern</h3>
+                <p class="exp-company">Generix Infotech Pvt Ltd</p>
+              </div>
+              <span class="date-badge bg-blue">May '24 &ndash; Jul '24</span>
+            </div>
+            <ul class="brutal-list">
+              <li>Developed web application modules using <strong>ASP.NET (HTML, CSS, JavaScript)</strong> and <strong>C#</strong> for <em>MATDAAN: Online Voting Management System</em>.</li>
+              <li>Created and optimized <strong>SQL Server</strong> database schemas, tables, and relationships.</li>
+              <li>Implemented secure data storage, user authentication, SQL queries, stored procedures, and triggers.</li>
+              <li>Collaborated with the development team for smooth backend&ndash;frontend integration.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Projects Section -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag bg-coral">03 // FEATURED WORK</span>
+          <h2 class="section-title">PROJECTS</h2>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <article class="brutal-card bg-white project-card">
+            <div class="card-header-bar bg-yellow">
+              <span class="mono-label">PROJECT 01 // WEB &amp; SQL</span>
+              <a href="#" class="live-pill" target="_blank" rel="noopener noreferrer">Live Link &#8599;</a>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">MATDAAN: Online Voting Management System</h3>
+              <p class="project-desc">
+                Secure online voting platform handling <strong>500+ simulated users</strong> with real-time vote processing, role-based access control (Admin/Voter), and automated duplicate vote prevention.
+              </p>
+              <div class="metric-row">
+                <span class="metric-badge bg-lime">90% Fewer Errors</span>
+                <span class="metric-badge bg-blue">25% Faster Retrieval</span>
+              </div>
+              <div class="tag-cloud">
+                <span class="tech-tag">ASP.NET</span>
+                <span class="tech-tag">C#</span>
+                <span class="tech-tag">SQL Server</span>
+                <span class="tech-tag">HTML/CSS/JS</span>
+              </div>
+              <button type="button" class="btn btn-black open-modal-btn" data-project="matdaan">
+                View Details
+              </button>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="brutal-card bg-white project-card">
+            <div class="card-header-bar bg-lime">
+              <span class="mono-label">PROJECT 02 // AI FULL-STACK</span>
+              <a href="#" class="live-pill" target="_blank" rel="noopener noreferrer">Live Link &#8599;</a>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Teachers Companion AI</h3>
+              <p class="project-desc">
+                Full-stack AI-powered web app helping teachers generate lesson plans, quizzes, and study materials dynamically using LLM APIs, Google OAuth, and Supabase.
+              </p>
+              <div class="metric-row">
+                <span class="metric-badge bg-yellow">60% Faster Content Gen</span>
+                <span class="metric-badge bg-coral">Google OAuth + Supabase</span>
+              </div>
+              <div class="tag-cloud">
+                <span class="tech-tag">React.js</span>
+                <span class="tech-tag">Node.js</span>
+                <span class="tech-tag">Supabase</span>
+                <span class="tech-tag">LLM Integration</span>
+              </div>
+              <button type="button" class="btn btn-black open-modal-btn" data-project="teachers-ai">
+                View Details
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education & Achievements Section -->
+    <section id="achievements" class="section bg-alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag bg-blue">04 // BACKGROUND</span>
+          <h2 class="section-title">EDUCATION &amp; ACHIEVEMENTS</h2>
+        </div>
+
+        <div class="two-col-grid">
+          <!-- Education -->
+          <div class="brutal-card bg-white">
+            <div class="card-header-bar bg-yellow">
+              <h3 class="card-title">Education</h3>
+            </div>
+            <div class="edu-list">
+              <div class="edu-item">
+                <div class="edu-top">
+                  <h4>Arka Jain University</h4>
+                  <span class="mono-badge">2022 &ndash; Present</span>
+                </div>
+                <p>B.Tech. in Computer Science and Engineering</p>
+              </div>
+              <div class="edu-item">
+                <div class="edu-top">
+                  <h4>Kerala Public School, Kadma</h4>
+                  <span class="mono-badge">2020 &ndash; 2021</span>
+                </div>
+                <p>ISC (Class XII) &mdash; <strong>79%</strong></p>
+              </div>
+              <div class="edu-item">
+                <div class="edu-top">
+                  <h4>Kerala Public School, Kadma</h4>
+                  <span class="mono-badge">2018 &ndash; 2019</span>
+                </div>
+                <p>ICSE (Class X) &mdash; <strong>86%</strong></p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Extracurriculars -->
+          <div class="brutal-card bg-white">
+            <div class="card-header-bar bg-coral">
+              <h3 class="card-title">Academic &amp; Extracurricular</h3>
+            </div>
+            <ul class="brutal-list padded-list">
+              <li><strong>Winner</strong> of &ldquo;Zero Violation: Inter College/School Basketball Tournament&rdquo; at Arka Jain University (Apr 2023).</li>
+              <li><strong>Volunteer</strong> at <strong>Hack Horizon 2k25</strong> (Apr 2025).</li>
+              <li><strong>PR Member</strong> of Rotaract Club of Arka Jain University (Jun 2023 &ndash; May 2026).</li>
+              <li><strong>Singing &amp; Cultural Team Lead</strong> of &ldquo;Dance and Drama Club&rdquo; (Jan 2023 &ndash; May 2026).</li>
+              <li><strong>Active Participant</strong> in <strong>GDG Arka Jain University</strong> (since May 2023).</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag bg-yellow">05 // GET IN TOUCH</span>
+          <h2 class="section-title">LET'S BUILD SOMETHING</h2>
+        </div>
+
+        <div class="two-col-grid">
+          <div class="brutal-card bg-lime contact-info-card">
+            <h3>Direct Contact</h3>
+            <p>Have an internship, full-time role, or freelance project in mind? Reach out directly:</p>
+            <div class="contact-actions">
+              <button type="button" class="btn btn-white" data-copy="imran46726.jsr@gmail.com">
+                Copy Email: imran46726.jsr@gmail.com
+              </button>
+              <button type="button" class="btn btn-white" data-copy="+91-8340445794">
+                Copy Phone: +91-8340445794
+              </button>
+            </div>
+            <div class="social-row">
+              <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="btn btn-black">GitHub &#8599;</a>
+              <a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer" class="btn btn-yellow">LinkedIn &#8599;</a>
+            </div>
+          </div>
+
+          <form class="brutal-card bg-white contact-form" id="contactForm" novalidate>
+            <div class="form-group">
+              <label for="nameInput">Your Name</label>
+              <input type="text" id="nameInput" name="name" placeholder="e.g. Alex Rivera" required />
+            </div>
+            <div class="form-group">
+              <label for="emailInput">Your Email</label>
+              <input type="email" id="emailInput" name="email" placeholder="alex@company.com" required />
+            </div>
+            <div class="form-group">
+              <label for="messageInput">Message</label>
+              <textarea id="messageInput" name="message" rows="4" placeholder="Tell me about your project or opportunity..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-yellow">Send Message &rarr;</button>
+            <p class="form-status" id="formStatus" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p class="mono-label">&copy; 2026 SHEIKH IMRAN. BUILT WITH NEOBRUTALISM.</p>
+      <a href="#hero" class="btn btn-white btn-sm">Back to Top &uarr;</a>
+    </div>
+  </footer>
+
+  <!-- Project Details Modal -->
+  <div class="modal-backdrop" id="projectModal" hidden role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="brutal-card bg-white modal-box">
+      <div class="card-header-bar bg-yellow">
+        <span class="mono-label" id="modalTag">PROJECT DETAILS</span>
+        <button type="button" class="modal-close" id="closeModalBtn" aria-label="Close modal">&times;</button>
+      </div>
+      <div class="modal-body">
+        <h3 id="modalTitle"></h3>
+        <p id="modalTech" class="mono-note"></p>
+        <ul id="modalBullets" class="brutal-list"></ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
